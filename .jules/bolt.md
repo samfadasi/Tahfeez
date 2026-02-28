@@ -1,0 +1,3 @@
+## 2024-05-24 - WebP conversion for static assets
+**Learning:** Even in repositories lacking application code (like pure documentation or landing pages), localizing external images and converting them to modern formats like WebP significantly reduces bandwidth usage and improves load times. For example, converting a PNG banner to WebP resulted in an ~87% size reduction (260KB to 33KB).
+**Action:** Always check external image assets in documentation for compression and localization opportunities to avoid unnecessary latency and dependency on external hosts.
